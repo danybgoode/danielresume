@@ -1,0 +1,32 @@
+{
+  "schema": "gf-project/1",
+  "id": "resume",
+  "name": "Daniel · résumé",
+  "summary": "",
+  "folder": "miyagisanchez-resume",
+  "tenant": null,
+  "recipe": null,
+  "urls": {
+    "public": [
+      {
+        "label": "Site",
+        "url": "https://daniel.despachobonsai.com"
+      }
+    ],
+    "admin": []
+  },
+  "repos": [
+    {
+      "repo": "danybgoode/danielresume",
+      "role": "app",
+      "url": "https://github.com/danybgoode/danielresume"
+    }
+  ],
+  "contacts": [],
+  "env": [
+    {
+      "where": "GitHub Actions",
+      "note": "repository secrets and variables"
+    }
+  ]
+}
